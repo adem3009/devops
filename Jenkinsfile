@@ -9,7 +9,7 @@ pipeline {
 
     environment {
         // ⚠️ Remplace par TON identifiant Docker Hub
-        DOCKERHUB_USER = 'TON_USER_DOCKERHUB'
+        DOCKERHUB_USER = 'adem3009'
         IMAGE_NAME     = "${DOCKERHUB_USER}/devops-springboot"
         IMAGE_TAG      = "${BUILD_NUMBER}"
     }
