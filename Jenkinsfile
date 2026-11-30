@@ -10,7 +10,7 @@ pipeline {
     environment {
         // ⚠️ Remplace par TON identifiant Docker Hub
         DOCKERHUB_USER = 'adem2559'
-        IMAGE_NAME     = "${DOCKERHUB_USER}/benromdhaneadem-5sim1-devops"
+        IMAGE_NAME     = "${DOCKERHUB_USER}/benromdhaneadem-4fintech4-devops"
         IMAGE_TAG      = "${BUILD_NUMBER}"
     }
 
